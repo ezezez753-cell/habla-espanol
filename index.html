@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://generativelanguage.googleapis.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<title>مدرب الإسباني</title>
+<meta name="description" content="مدرب محادثة إسباني بالمصري، من A2 لـ B1">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="إسباني">
+<meta name="theme-color" content="#1b3fae"><link rel="stylesheet" href="css/style.css"></head><body>
+<main id="main">
+ <section id="hablar"></section>
+ <section id="sesion" hidden>
+  <div class="top"><div class="in"><button id="back" aria-label="رجوع">رجوع</button><div class="t"><b id="sT"></b><small id="sM"></small></div><button id="end" class="end">قيّمني</button></div></div>
+  <div id="log" aria-live="polite"></div>
+  <div id="comp"><div><div id="hints" hidden></div><p id="say" class="soft" hidden></p>
+   <div class="line"><button id="mic" aria-label="اتكلم"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="9" y="2.5" width="6" height="12" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5"/></svg></button>
+   <textarea id="txt" dir="auto" autocomplete="off" aria-label="كلامك" placeholder="اتكلم أو اكتب، ولو وقفت اسأل بالعربي"></textarea><button id="send" class="go">ابعت</button></div>
+   <div class="row" style="justify-content:space-between"><button id="help" class="link">مش عارف أقول إيه</button><button id="mode" class="link"></button></div></div></div>
+ </section>
+ <section id="errores" hidden></section>
+ <section id="progreso" hidden></section>
+</main>
+<nav id="nav"><button data-go="hablar">اتكلم</button><button data-go="errores">غلطاتي</button><button data-go="progreso">مستوايا</button></nav>
+<div id="note" role="status" hidden></div>
+<script src="js/coach.js"></script><script src="js/sound.js"></script><script src="js/app.js"></script>
+</body></html>

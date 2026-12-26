@@ -1,0 +1,10 @@
+{
+  "name": "مدرب الإسباني", "short_name": "إسباني", "description": "مدرب محادثة إسباني بالمصري، من A2 لـ B1",
+  "lang": "ar", "dir": "rtl", "id": "./", "start_url": "./", "scope": "./", "display": "standalone",
+  "background_color": "#1b3fae", "theme_color": "#1b3fae",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
